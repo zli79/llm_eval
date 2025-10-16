@@ -1,0 +1,862 @@
+[
+  {
+    "id": 24,
+    "activity_label": "Roof shingle removal",
+    "context": "A man is sitting on a roof. he",
+    "choices": [
+      "is using wrap to wrap a pair of skis.",
+      "is ripping level tiles off.",
+      "is holding a rubik's cube.",
+      "starts pulling up roofing on a roof."
+    ],
+    "choice_contexts": [
+      {
+        "context": "A man is sitting on a roof. he",
+        "choice": "is using wrap to wrap a pair of skis.",
+        "full_context": "A man is sitting on a roof. he is using wrap to wrap a pair of skis.",
+        "choice_id": 0,
+        "is_correct": false
+      },
+      {
+        "context": "A man is sitting on a roof. he",
+        "choice": "is ripping level tiles off.",
+        "full_context": "A man is sitting on a roof. he is ripping level tiles off.",
+        "choice_id": 1,
+        "is_correct": false
+      },
+      {
+        "context": "A man is sitting on a roof. he",
+        "choice": "is holding a rubik's cube.",
+        "full_context": "A man is sitting on a roof. he is holding a rubik's cube.",
+        "choice_id": 2,
+        "is_correct": false
+      },
+      {
+        "context": "A man is sitting on a roof. he",
+        "choice": "starts pulling up roofing on a roof.",
+        "full_context": "A man is sitting on a roof. he starts pulling up roofing on a roof.",
+        "choice_id": 3,
+        "is_correct": true
+      }
+    ],
+    "label": 3,
+    "source": ""
+  },
+  {
+    "id": 92,
+    "activity_label": "Clean and jerk",
+    "context": "A lady walks to a barbell. She bends down and grabs the pole. the lady",
+    "choices": [
+      "swings and lands in her arms.",
+      "pulls the barbell forward.",
+      "pulls a rope attached to the barbell.",
+      "stands and lifts the weight over her head."
+    ],
+    "choice_contexts": [
+      {
+        "context": "A lady walks to a barbell. She bends down and grabs the pole. the lady",
+        "choice": "swings and lands in her arms.",
+        "full_context": "A lady walks to a barbell. She bends down and grabs the pole. the lady swings and lands in her arms.",
+        "choice_id": 0,
+        "is_correct": false
+      },
+      {
+        "context": "A lady walks to a barbell. She bends down and grabs the pole. the lady",
+        "choice": "pulls the barbell forward.",
+        "full_context": "A lady walks to a barbell. She bends down and grabs the pole. the lady pulls the barbell forward.",
+        "choice_id": 1,
+        "is_correct": false
+      },
+      {
+        "context": "A lady walks to a barbell. She bends down and grabs the pole. the lady",
+        "choice": "pulls a rope attached to the barbell.",
+        "full_context": "A lady walks to a barbell. She bends down and grabs the pole. the lady pulls a rope attached to the barbell.",
+        "choice_id": 2,
+        "is_correct": false
+      },
+      {
+        "context": "A lady walks to a barbell. She bends down and grabs the pole. the lady",
+        "choice": "stands and lifts the weight over her head.",
+        "full_context": "A lady walks to a barbell. She bends down and grabs the pole. the lady stands and lifts the weight over her head.",
+        "choice_id": 3,
+        "is_correct": true
+      }
+    ],
+    "label": 3,
+    "source": ""
+  },
+  {
+    "id": 106,
+    "activity_label": "Canoeing",
+    "context": "Two women in a child are shown in a canoe while a man pulls the canoe while standing in the water, with other individuals visible in the background. the child and a different man",
+    "choices": [
+      "are then shown paddling down a river in a boat while a woman talks.",
+      "are driving the canoe, they go down the river flowing side to side.",
+      "sit in a canoe while the man paddles.",
+      "walking go down the rapids, while the man in his helicopter almost falls and goes out of canoehood."
+    ],
+    "choice_contexts": [
+      {
+        "context": "Two women in a child are shown in a canoe while a man pulls the canoe while standing in the water, with other individuals visible in the background. the child and a different man",
+        "choice": "are then shown paddling down a river in a boat while a woman talks.",
+        "full_context": "Two women in a child are shown in a canoe while a man pulls the canoe while standing in the water, with other individuals visible in the background. the child and a different man are then shown paddling down a river in a boat while a woman talks.",
+        "choice_id": 0,
+        "is_correct": false
+      },
+      {
+        "context": "Two women in a child are shown in a canoe while a man pulls the canoe while standing in the water, with other individuals visible in the background. the child and a different man",
+        "choice": "are driving the canoe, they go down the river flowing side to side.",
+        "full_context": "Two women in a child are shown in a canoe while a man pulls the canoe while standing in the water, with other individuals visible in the background. the child and a different man are driving the canoe, they go down the river flowing side to side.",
+        "choice_id": 1,
+        "is_correct": false
+      },
+      {
+        "context": "Two women in a child are shown in a canoe while a man pulls the canoe while standing in the water, with other individuals visible in the background. the child and a different man",
+        "choice": "sit in a canoe while the man paddles.",
+        "full_context": "Two women in a child are shown in a canoe while a man pulls the canoe while standing in the water, with other individuals visible in the background. the child and a different man sit in a canoe while the man paddles.",
+        "choice_id": 2,
+        "is_correct": true
+      },
+      {
+        "context": "Two women in a child are shown in a canoe while a man pulls the canoe while standing in the water, with other individuals visible in the background. the child and a different man",
+        "choice": "walking go down the rapids, while the man in his helicopter almost falls and goes out of canoehood.",
+        "full_context": "Two women in a child are shown in a canoe while a man pulls the canoe while standing in the water, with other individuals visible in the background. the child and a different man walking go down the rapids, while the man in his helicopter almost falls and goes out of canoehood.",
+        "choice_id": 3,
+        "is_correct": false
+      }
+    ],
+    "label": 2,
+    "source": ""
+  },
+  {
+    "id": 114,
+    "activity_label": "High jump",
+    "context": "A boy is running down a track. the boy",
+    "choices": [
+      "runs into a car.",
+      "gets in a mat.",
+      "lifts his body above the height of a pole.",
+      "stands on his hands and springs."
+    ],
+    "choice_contexts": [
+      {
+        "context": "A boy is running down a track. the boy",
+        "choice": "runs into a car.",
+        "full_context": "A boy is running down a track. the boy runs into a car.",
+        "choice_id": 0,
+        "is_correct": false
+      },
+      {
+        "context": "A boy is running down a track. the boy",
+        "choice": "gets in a mat.",
+        "full_context": "A boy is running down a track. the boy gets in a mat.",
+        "choice_id": 1,
+        "is_correct": false
+      },
+      {
+        "context": "A boy is running down a track. the boy",
+        "choice": "lifts his body above the height of a pole.",
+        "full_context": "A boy is running down a track. the boy lifts his body above the height of a pole.",
+        "choice_id": 2,
+        "is_correct": true
+      },
+      {
+        "context": "A boy is running down a track. the boy",
+        "choice": "stands on his hands and springs.",
+        "full_context": "A boy is running down a track. the boy stands on his hands and springs.",
+        "choice_id": 3,
+        "is_correct": false
+      }
+    ],
+    "label": 2,
+    "source": ""
+  },
+  {
+    "id": 116,
+    "activity_label": "High jump",
+    "context": "The boy lifts his body above the height of a pole. The boy lands on his back on to a red mat. the boy",
+    "choices": [
+      "turns his body around on the mat.",
+      "gets up from the mat.",
+      "continues to lift his body over the pole.",
+      "wiggles out of the mat."
+    ],
+    "choice_contexts": [
+      {
+        "context": "The boy lifts his body above the height of a pole. The boy lands on his back on to a red mat. the boy",
+        "choice": "turns his body around on the mat.",
+        "full_context": "The boy lifts his body above the height of a pole. The boy lands on his back on to a red mat. the boy turns his body around on the mat.",
+        "choice_id": 0,
+        "is_correct": false
+      },
+      {
+        "context": "The boy lifts his body above the height of a pole. The boy lands on his back on to a red mat. the boy",
+        "choice": "gets up from the mat.",
+        "full_context": "The boy lifts his body above the height of a pole. The boy lands on his back on to a red mat. the boy gets up from the mat.",
+        "choice_id": 1,
+        "is_correct": true
+      },
+      {
+        "context": "The boy lifts his body above the height of a pole. The boy lands on his back on to a red mat. the boy",
+        "choice": "continues to lift his body over the pole.",
+        "full_context": "The boy lifts his body above the height of a pole. The boy lands on his back on to a red mat. the boy continues to lift his body over the pole.",
+        "choice_id": 2,
+        "is_correct": false
+      },
+      {
+        "context": "The boy lifts his body above the height of a pole. The boy lands on his back on to a red mat. the boy",
+        "choice": "wiggles out of the mat.",
+        "full_context": "The boy lifts his body above the height of a pole. The boy lands on his back on to a red mat. the boy wiggles out of the mat.",
+        "choice_id": 3,
+        "is_correct": false
+      }
+    ],
+    "label": 1,
+    "source": ""
+  },
+  {
+    "id": 117,
+    "activity_label": "High jump",
+    "context": "The boy lands on his back on to a red mat. The boy gets up from the mat. the boy",
+    "choices": [
+      "starts doing spins.",
+      "celebrates by clapping and flexing both arms.",
+      "is dancing on the mat.",
+      "does jump jacks on his stick."
+    ],
+    "choice_contexts": [
+      {
+        "context": "The boy lands on his back on to a red mat. The boy gets up from the mat. the boy",
+        "choice": "starts doing spins.",
+        "full_context": "The boy lands on his back on to a red mat. The boy gets up from the mat. the boy starts doing spins.",
+        "choice_id": 0,
+        "is_correct": false
+      },
+      {
+        "context": "The boy lands on his back on to a red mat. The boy gets up from the mat. the boy",
+        "choice": "celebrates by clapping and flexing both arms.",
+        "full_context": "The boy lands on his back on to a red mat. The boy gets up from the mat. the boy celebrates by clapping and flexing both arms.",
+        "choice_id": 1,
+        "is_correct": true
+      },
+      {
+        "context": "The boy lands on his back on to a red mat. The boy gets up from the mat. the boy",
+        "choice": "is dancing on the mat.",
+        "full_context": "The boy lands on his back on to a red mat. The boy gets up from the mat. the boy is dancing on the mat.",
+        "choice_id": 2,
+        "is_correct": false
+      },
+      {
+        "context": "The boy lands on his back on to a red mat. The boy gets up from the mat. the boy",
+        "choice": "does jump jacks on his stick.",
+        "full_context": "The boy lands on his back on to a red mat. The boy gets up from the mat. the boy does jump jacks on his stick.",
+        "choice_id": 3,
+        "is_correct": false
+      }
+    ],
+    "label": 1,
+    "source": ""
+  },
+  {
+    "id": 149,
+    "activity_label": "Playing harmonica",
+    "context": "A man is standing in front of a camera. He starts playing a harmonica for the camera. he",
+    "choices": [
+      "begins to play the harmonica with his body while looking at the camera.",
+      "seems to be singing while playing the harmonica.",
+      "rocks back and forth to the music as he goes.",
+      "painted a fence in front of the camera."
+    ],
+    "choice_contexts": [
+      {
+        "context": "A man is standing in front of a camera. He starts playing a harmonica for the camera. he",
+        "choice": "begins to play the harmonica with his body while looking at the camera.",
+        "full_context": "A man is standing in front of a camera. He starts playing a harmonica for the camera. he begins to play the harmonica with his body while looking at the camera.",
+        "choice_id": 0,
+        "is_correct": false
+      },
+      {
+        "context": "A man is standing in front of a camera. He starts playing a harmonica for the camera. he",
+        "choice": "seems to be singing while playing the harmonica.",
+        "full_context": "A man is standing in front of a camera. He starts playing a harmonica for the camera. he seems to be singing while playing the harmonica.",
+        "choice_id": 1,
+        "is_correct": false
+      },
+      {
+        "context": "A man is standing in front of a camera. He starts playing a harmonica for the camera. he",
+        "choice": "rocks back and forth to the music as he goes.",
+        "full_context": "A man is standing in front of a camera. He starts playing a harmonica for the camera. he rocks back and forth to the music as he goes.",
+        "choice_id": 2,
+        "is_correct": true
+      },
+      {
+        "context": "A man is standing in front of a camera. He starts playing a harmonica for the camera. he",
+        "choice": "painted a fence in front of the camera.",
+        "full_context": "A man is standing in front of a camera. He starts playing a harmonica for the camera. he painted a fence in front of the camera.",
+        "choice_id": 3,
+        "is_correct": false
+      }
+    ],
+    "label": 2,
+    "source": ""
+  },
+  {
+    "id": 170,
+    "activity_label": "Sumo",
+    "context": "A cartoon animation video is shown with people wandering around and rockets being shot. two men",
+    "choices": [
+      "fight robots of evil and ends with a to be continued.",
+      "are then shown in closeups shooting a shot put.",
+      "push a child in a speedboat in the water.",
+      "look in the cameraman's eye and smile."
+    ],
+    "choice_contexts": [
+      {
+        "context": "A cartoon animation video is shown with people wandering around and rockets being shot. two men",
+        "choice": "fight robots of evil and ends with a to be continued.",
+        "full_context": "A cartoon animation video is shown with people wandering around and rockets being shot. two men fight robots of evil and ends with a to be continued.",
+        "choice_id": 0,
+        "is_correct": true
+      },
+      {
+        "context": "A cartoon animation video is shown with people wandering around and rockets being shot. two men",
+        "choice": "are then shown in closeups shooting a shot put.",
+        "full_context": "A cartoon animation video is shown with people wandering around and rockets being shot. two men are then shown in closeups shooting a shot put.",
+        "choice_id": 1,
+        "is_correct": false
+      },
+      {
+        "context": "A cartoon animation video is shown with people wandering around and rockets being shot. two men",
+        "choice": "push a child in a speedboat in the water.",
+        "full_context": "A cartoon animation video is shown with people wandering around and rockets being shot. two men push a child in a speedboat in the water.",
+        "choice_id": 2,
+        "is_correct": false
+      },
+      {
+        "context": "A cartoon animation video is shown with people wandering around and rockets being shot. two men",
+        "choice": "look in the cameraman's eye and smile.",
+        "full_context": "A cartoon animation video is shown with people wandering around and rockets being shot. two men look in the cameraman's eye and smile.",
+        "choice_id": 3,
+        "is_correct": false
+      }
+    ],
+    "label": 0,
+    "source": ""
+  },
+  {
+    "id": 180,
+    "activity_label": "Sharpening knives",
+    "context": "A man is holding a pocket knife while sitting on some rocks in the wilderness. then he",
+    "choices": [
+      "opens a can of oil put oil on the knife, and puts oil on a knife and press it through a can filled with oil then cuts several pieces from the sandwiches.",
+      "takes a small stone from the flowing river and smashes it on another stone.",
+      "uses the knife to shave his leg.",
+      "sand the rocks and tops them by using strong pressure."
+    ],
+    "choice_contexts": [
+      {
+        "context": "A man is holding a pocket knife while sitting on some rocks in the wilderness. then he",
+        "choice": "opens a can of oil put oil on the knife, and puts oil on a knife and press it through a can filled with oil then cuts several pieces from the sandwiches.",
+        "full_context": "A man is holding a pocket knife while sitting on some rocks in the wilderness. then he opens a can of oil put oil on the knife, and puts oil on a knife and press it through a can filled with oil then cuts several pieces from the sandwiches.",
+        "choice_id": 0,
+        "is_correct": false
+      },
+      {
+        "context": "A man is holding a pocket knife while sitting on some rocks in the wilderness. then he",
+        "choice": "takes a small stone from the flowing river and smashes it on another stone.",
+        "full_context": "A man is holding a pocket knife while sitting on some rocks in the wilderness. then he takes a small stone from the flowing river and smashes it on another stone.",
+        "choice_id": 1,
+        "is_correct": true
+      },
+      {
+        "context": "A man is holding a pocket knife while sitting on some rocks in the wilderness. then he",
+        "choice": "uses the knife to shave his leg.",
+        "full_context": "A man is holding a pocket knife while sitting on some rocks in the wilderness. then he uses the knife to shave his leg.",
+        "choice_id": 2,
+        "is_correct": false
+      },
+      {
+        "context": "A man is holding a pocket knife while sitting on some rocks in the wilderness. then he",
+        "choice": "sand the rocks and tops them by using strong pressure.",
+        "full_context": "A man is holding a pocket knife while sitting on some rocks in the wilderness. then he sand the rocks and tops them by using strong pressure.",
+        "choice_id": 3,
+        "is_correct": false
+      }
+    ],
+    "label": 1,
+    "source": ""
+  },
+  {
+    "id": 182,
+    "activity_label": "Sharpening knives",
+    "context": "Then he takes a small stone from the flowing river and smashes it on another stone. He starts to crush the small stone to smaller pieces. he",
+    "choices": [
+      "cuts the center stone in half and blow it on to make it bigger.",
+      "grind it hard to make the pieces smaller.",
+      "eventually brings it back into view and adds it to the smaller ones to make a small triangular shaped piece.",
+      "starts to party with them and throw the pieces by hand while they celebrate."
+    ],
+    "choice_contexts": [
+      {
+        "context": "Then he takes a small stone from the flowing river and smashes it on another stone. He starts to crush the small stone to smaller pieces. he",
+        "choice": "cuts the center stone in half and blow it on to make it bigger.",
+        "full_context": "Then he takes a small stone from the flowing river and smashes it on another stone. He starts to crush the small stone to smaller pieces. he cuts the center stone in half and blow it on to make it bigger.",
+        "choice_id": 0,
+        "is_correct": false
+      },
+      {
+        "context": "Then he takes a small stone from the flowing river and smashes it on another stone. He starts to crush the small stone to smaller pieces. he",
+        "choice": "grind it hard to make the pieces smaller.",
+        "full_context": "Then he takes a small stone from the flowing river and smashes it on another stone. He starts to crush the small stone to smaller pieces. he grind it hard to make the pieces smaller.",
+        "choice_id": 1,
+        "is_correct": true
+      },
+      {
+        "context": "Then he takes a small stone from the flowing river and smashes it on another stone. He starts to crush the small stone to smaller pieces. he",
+        "choice": "eventually brings it back into view and adds it to the smaller ones to make a small triangular shaped piece.",
+        "full_context": "Then he takes a small stone from the flowing river and smashes it on another stone. He starts to crush the small stone to smaller pieces. he eventually brings it back into view and adds it to the smaller ones to make a small triangular shaped piece.",
+        "choice_id": 2,
+        "is_correct": false
+      },
+      {
+        "context": "Then he takes a small stone from the flowing river and smashes it on another stone. He starts to crush the small stone to smaller pieces. he",
+        "choice": "starts to party with them and throw the pieces by hand while they celebrate.",
+        "full_context": "Then he takes a small stone from the flowing river and smashes it on another stone. He starts to crush the small stone to smaller pieces. he starts to party with them and throw the pieces by hand while they celebrate.",
+        "choice_id": 3,
+        "is_correct": false
+      }
+    ],
+    "label": 1,
+    "source": ""
+  },
+  {
+    "id": 185,
+    "activity_label": "Sharpening knives",
+    "context": "Then he takes a piece of bark and rubs the powered stone pieces onto it. The stone particles stick to the wet piece of wood. he",
+    "choices": [
+      "uses a small brush to polish one of the stone pieces.",
+      "then uses a strip of sealing tape to seal the board and then smooths the bottom of the board.",
+      "walks towards the camera.",
+      "then takes the knife and sharpens it against the wood piece."
+    ],
+    "choice_contexts": [
+      {
+        "context": "Then he takes a piece of bark and rubs the powered stone pieces onto it. The stone particles stick to the wet piece of wood. he",
+        "choice": "uses a small brush to polish one of the stone pieces.",
+        "full_context": "Then he takes a piece of bark and rubs the powered stone pieces onto it. The stone particles stick to the wet piece of wood. he uses a small brush to polish one of the stone pieces.",
+        "choice_id": 0,
+        "is_correct": false
+      },
+      {
+        "context": "Then he takes a piece of bark and rubs the powered stone pieces onto it. The stone particles stick to the wet piece of wood. he",
+        "choice": "then uses a strip of sealing tape to seal the board and then smooths the bottom of the board.",
+        "full_context": "Then he takes a piece of bark and rubs the powered stone pieces onto it. The stone particles stick to the wet piece of wood. he then uses a strip of sealing tape to seal the board and then smooths the bottom of the board.",
+        "choice_id": 1,
+        "is_correct": false
+      },
+      {
+        "context": "Then he takes a piece of bark and rubs the powered stone pieces onto it. The stone particles stick to the wet piece of wood. he",
+        "choice": "walks towards the camera.",
+        "full_context": "Then he takes a piece of bark and rubs the powered stone pieces onto it. The stone particles stick to the wet piece of wood. he walks towards the camera.",
+        "choice_id": 2,
+        "is_correct": false
+      },
+      {
+        "context": "Then he takes a piece of bark and rubs the powered stone pieces onto it. The stone particles stick to the wet piece of wood. he",
+        "choice": "then takes the knife and sharpens it against the wood piece.",
+        "full_context": "Then he takes a piece of bark and rubs the powered stone pieces onto it. The stone particles stick to the wet piece of wood. he then takes the knife and sharpens it against the wood piece.",
+        "choice_id": 3,
+        "is_correct": true
+      }
+    ],
+    "label": 3,
+    "source": ""
+  },
+  {
+    "id": 186,
+    "activity_label": "Sharpening knives",
+    "context": "The stone particles stick to the wet piece of wood. He then takes the knife and sharpens it against the wood piece. he",
+    "choices": [
+      "then cuts off the excess hair of the wood.",
+      "scrapes the wood with a broom in the cutting tool used in sharpening the instrument.",
+      "writes on the board again.",
+      "then notices a little black and green poisonous frog sitting next to him."
+    ],
+    "choice_contexts": [
+      {
+        "context": "The stone particles stick to the wet piece of wood. He then takes the knife and sharpens it against the wood piece. he",
+        "choice": "then cuts off the excess hair of the wood.",
+        "full_context": "The stone particles stick to the wet piece of wood. He then takes the knife and sharpens it against the wood piece. he then cuts off the excess hair of the wood.",
+        "choice_id": 0,
+        "is_correct": false
+      },
+      {
+        "context": "The stone particles stick to the wet piece of wood. He then takes the knife and sharpens it against the wood piece. he",
+        "choice": "scrapes the wood with a broom in the cutting tool used in sharpening the instrument.",
+        "full_context": "The stone particles stick to the wet piece of wood. He then takes the knife and sharpens it against the wood piece. he scrapes the wood with a broom in the cutting tool used in sharpening the instrument.",
+        "choice_id": 1,
+        "is_correct": false
+      },
+      {
+        "context": "The stone particles stick to the wet piece of wood. He then takes the knife and sharpens it against the wood piece. he",
+        "choice": "writes on the board again.",
+        "full_context": "The stone particles stick to the wet piece of wood. He then takes the knife and sharpens it against the wood piece. he writes on the board again.",
+        "choice_id": 2,
+        "is_correct": false
+      },
+      {
+        "context": "The stone particles stick to the wet piece of wood. He then takes the knife and sharpens it against the wood piece. he",
+        "choice": "then notices a little black and green poisonous frog sitting next to him.",
+        "full_context": "The stone particles stick to the wet piece of wood. He then takes the knife and sharpens it against the wood piece. he then notices a little black and green poisonous frog sitting next to him.",
+        "choice_id": 3,
+        "is_correct": true
+      }
+    ],
+    "label": 3,
+    "source": ""
+  },
+  {
+    "id": 187,
+    "activity_label": "Sharpening knives",
+    "context": "He then takes the knife and sharpens it against the wood piece. He then notices a little black and green poisonous frog sitting next to him. the frog",
+    "choices": [
+      "eventually gets to get up and marches out of the room waving its body about.",
+      "then starts to get up from the chair and begins walking towards the camera.",
+      "then escapes and jumps away.",
+      "is acting crazy and attacking him while he is cooking."
+    ],
+    "choice_contexts": [
+      {
+        "context": "He then takes the knife and sharpens it against the wood piece. He then notices a little black and green poisonous frog sitting next to him. the frog",
+        "choice": "eventually gets to get up and marches out of the room waving its body about.",
+        "full_context": "He then takes the knife and sharpens it against the wood piece. He then notices a little black and green poisonous frog sitting next to him. the frog eventually gets to get up and marches out of the room waving its body about.",
+        "choice_id": 0,
+        "is_correct": false
+      },
+      {
+        "context": "He then takes the knife and sharpens it against the wood piece. He then notices a little black and green poisonous frog sitting next to him. the frog",
+        "choice": "then starts to get up from the chair and begins walking towards the camera.",
+        "full_context": "He then takes the knife and sharpens it against the wood piece. He then notices a little black and green poisonous frog sitting next to him. the frog then starts to get up from the chair and begins walking towards the camera.",
+        "choice_id": 1,
+        "is_correct": false
+      },
+      {
+        "context": "He then takes the knife and sharpens it against the wood piece. He then notices a little black and green poisonous frog sitting next to him. the frog",
+        "choice": "then escapes and jumps away.",
+        "full_context": "He then takes the knife and sharpens it against the wood piece. He then notices a little black and green poisonous frog sitting next to him. the frog then escapes and jumps away.",
+        "choice_id": 2,
+        "is_correct": true
+      },
+      {
+        "context": "He then takes the knife and sharpens it against the wood piece. He then notices a little black and green poisonous frog sitting next to him. the frog",
+        "choice": "is acting crazy and attacking him while he is cooking.",
+        "full_context": "He then takes the knife and sharpens it against the wood piece. He then notices a little black and green poisonous frog sitting next to him. the frog is acting crazy and attacking him while he is cooking.",
+        "choice_id": 3,
+        "is_correct": false
+      }
+    ],
+    "label": 2,
+    "source": ""
+  },
+  {
+    "id": 188,
+    "activity_label": "Sharpening knives",
+    "context": "He then notices a little black and green poisonous frog sitting next to him. The frog then escapes and jumps away. he",
+    "choices": [
+      "sits and hugs another man and also adjusts his camera.",
+      "then sits there staring at his text machine as if he has actually been given a gift from god.",
+      "explains how the frog secretes a poisonous fluid that can be extremely harmful.",
+      "takes the frog on his hand and tickles the back of it."
+    ],
+    "choice_contexts": [
+      {
+        "context": "He then notices a little black and green poisonous frog sitting next to him. The frog then escapes and jumps away. he",
+        "choice": "sits and hugs another man and also adjusts his camera.",
+        "full_context": "He then notices a little black and green poisonous frog sitting next to him. The frog then escapes and jumps away. he sits and hugs another man and also adjusts his camera.",
+        "choice_id": 0,
+        "is_correct": false
+      },
+      {
+        "context": "He then notices a little black and green poisonous frog sitting next to him. The frog then escapes and jumps away. he",
+        "choice": "then sits there staring at his text machine as if he has actually been given a gift from god.",
+        "full_context": "He then notices a little black and green poisonous frog sitting next to him. The frog then escapes and jumps away. he then sits there staring at his text machine as if he has actually been given a gift from god.",
+        "choice_id": 1,
+        "is_correct": false
+      },
+      {
+        "context": "He then notices a little black and green poisonous frog sitting next to him. The frog then escapes and jumps away. he",
+        "choice": "explains how the frog secretes a poisonous fluid that can be extremely harmful.",
+        "full_context": "He then notices a little black and green poisonous frog sitting next to him. The frog then escapes and jumps away. he explains how the frog secretes a poisonous fluid that can be extremely harmful.",
+        "choice_id": 2,
+        "is_correct": true
+      },
+      {
+        "context": "He then notices a little black and green poisonous frog sitting next to him. The frog then escapes and jumps away. he",
+        "choice": "takes the frog on his hand and tickles the back of it.",
+        "full_context": "He then notices a little black and green poisonous frog sitting next to him. The frog then escapes and jumps away. he takes the frog on his hand and tickles the back of it.",
+        "choice_id": 3,
+        "is_correct": false
+      }
+    ],
+    "label": 2,
+    "source": ""
+  },
+  {
+    "id": 192,
+    "activity_label": "Playing bagpipes",
+    "context": "A person is playing bagpipes out in a park. A man and two boys watching from a far. the camera",
+    "choices": [
+      "shoots areas all around the park while the bagpipes play.",
+      "is covered to the boy that is playing there.",
+      "then goes black and we see a black opening scene.",
+      "watching the boy and boy as they play a game of drums."
+    ],
+    "choice_contexts": [
+      {
+        "context": "A person is playing bagpipes out in a park. A man and two boys watching from a far. the camera",
+        "choice": "shoots areas all around the park while the bagpipes play.",
+        "full_context": "A person is playing bagpipes out in a park. A man and two boys watching from a far. the camera shoots areas all around the park while the bagpipes play.",
+        "choice_id": 0,
+        "is_correct": true
+      },
+      {
+        "context": "A person is playing bagpipes out in a park. A man and two boys watching from a far. the camera",
+        "choice": "is covered to the boy that is playing there.",
+        "full_context": "A person is playing bagpipes out in a park. A man and two boys watching from a far. the camera is covered to the boy that is playing there.",
+        "choice_id": 1,
+        "is_correct": false
+      },
+      {
+        "context": "A person is playing bagpipes out in a park. A man and two boys watching from a far. the camera",
+        "choice": "then goes black and we see a black opening scene.",
+        "full_context": "A person is playing bagpipes out in a park. A man and two boys watching from a far. the camera then goes black and we see a black opening scene.",
+        "choice_id": 2,
+        "is_correct": false
+      },
+      {
+        "context": "A person is playing bagpipes out in a park. A man and two boys watching from a far. the camera",
+        "choice": "watching the boy and boy as they play a game of drums.",
+        "full_context": "A person is playing bagpipes out in a park. A man and two boys watching from a far. the camera watching the boy and boy as they play a game of drums.",
+        "choice_id": 3,
+        "is_correct": false
+      }
+    ],
+    "label": 0,
+    "source": ""
+  },
+  {
+    "id": 200,
+    "activity_label": "Playing water polo",
+    "context": "Two people are seen passing a ball back and fourth in a pool and leads into one speaking to the camera. the man",
+    "choices": [
+      "dips the ball and walks back with the boy and pours detergent into a cup again.",
+      "then throws the ball into the pool and begins running around with a sail in his hand while a group of men watch.",
+      "then takes a drink having a conversation with another man and another man leads into him throwing balls in the water and laughing to the camera.",
+      "demonstrates how to properly throw the ball with his hands while still speaking to the camera."
+    ],
+    "choice_contexts": [
+      {
+        "context": "Two people are seen passing a ball back and fourth in a pool and leads into one speaking to the camera. the man",
+        "choice": "dips the ball and walks back with the boy and pours detergent into a cup again.",
+        "full_context": "Two people are seen passing a ball back and fourth in a pool and leads into one speaking to the camera. the man dips the ball and walks back with the boy and pours detergent into a cup again.",
+        "choice_id": 0,
+        "is_correct": false
+      },
+      {
+        "context": "Two people are seen passing a ball back and fourth in a pool and leads into one speaking to the camera. the man",
+        "choice": "then throws the ball into the pool and begins running around with a sail in his hand while a group of men watch.",
+        "full_context": "Two people are seen passing a ball back and fourth in a pool and leads into one speaking to the camera. the man then throws the ball into the pool and begins running around with a sail in his hand while a group of men watch.",
+        "choice_id": 1,
+        "is_correct": false
+      },
+      {
+        "context": "Two people are seen passing a ball back and fourth in a pool and leads into one speaking to the camera. the man",
+        "choice": "then takes a drink having a conversation with another man and another man leads into him throwing balls in the water and laughing to the camera.",
+        "full_context": "Two people are seen passing a ball back and fourth in a pool and leads into one speaking to the camera. the man then takes a drink having a conversation with another man and another man leads into him throwing balls in the water and laughing to the camera.",
+        "choice_id": 2,
+        "is_correct": false
+      },
+      {
+        "context": "Two people are seen passing a ball back and fourth in a pool and leads into one speaking to the camera. the man",
+        "choice": "demonstrates how to properly throw the ball with his hands while still speaking to the camera.",
+        "full_context": "Two people are seen passing a ball back and fourth in a pool and leads into one speaking to the camera. the man demonstrates how to properly throw the ball with his hands while still speaking to the camera.",
+        "choice_id": 3,
+        "is_correct": true
+      }
+    ],
+    "label": 3,
+    "source": ""
+  },
+  {
+    "id": 225,
+    "activity_label": "Having an ice cream",
+    "context": "A woman is sitting at a table in a fast food restaurant while eating. She continually speaks to nobody as she eats. she",
+    "choices": [
+      "is then seen sitting alone as she eats a cold brown ice cream.",
+      "pauses in the process of eating to enjoy her food.",
+      "stands up and grabs her purse, continuing to talk and laugh as she leaves.",
+      "picks up another chocolate bar and chews it as she talks."
+    ],
+    "choice_contexts": [
+      {
+        "context": "A woman is sitting at a table in a fast food restaurant while eating. She continually speaks to nobody as she eats. she",
+        "choice": "is then seen sitting alone as she eats a cold brown ice cream.",
+        "full_context": "A woman is sitting at a table in a fast food restaurant while eating. She continually speaks to nobody as she eats. she is then seen sitting alone as she eats a cold brown ice cream.",
+        "choice_id": 0,
+        "is_correct": false
+      },
+      {
+        "context": "A woman is sitting at a table in a fast food restaurant while eating. She continually speaks to nobody as she eats. she",
+        "choice": "pauses in the process of eating to enjoy her food.",
+        "full_context": "A woman is sitting at a table in a fast food restaurant while eating. She continually speaks to nobody as she eats. she pauses in the process of eating to enjoy her food.",
+        "choice_id": 1,
+        "is_correct": false
+      },
+      {
+        "context": "A woman is sitting at a table in a fast food restaurant while eating. She continually speaks to nobody as she eats. she",
+        "choice": "stands up and grabs her purse, continuing to talk and laugh as she leaves.",
+        "full_context": "A woman is sitting at a table in a fast food restaurant while eating. She continually speaks to nobody as she eats. she stands up and grabs her purse, continuing to talk and laugh as she leaves.",
+        "choice_id": 2,
+        "is_correct": true
+      },
+      {
+        "context": "A woman is sitting at a table in a fast food restaurant while eating. She continually speaks to nobody as she eats. she",
+        "choice": "picks up another chocolate bar and chews it as she talks.",
+        "full_context": "A woman is sitting at a table in a fast food restaurant while eating. She continually speaks to nobody as she eats. she picks up another chocolate bar and chews it as she talks.",
+        "choice_id": 3,
+        "is_correct": false
+      }
+    ],
+    "label": 2,
+    "source": ""
+  },
+  {
+    "id": 245,
+    "activity_label": "Cheerleading",
+    "context": "A group of cheerleaders run onto a stage before a cheering audience. they",
+    "choices": [
+      "get into formation, then begin dancing and flipping as male cheerleaders join them.",
+      "perform a cheer routine before the girls, along with makeup artists, spread out and pose.",
+      "take turns jumping on each other like they are performing karate.",
+      "are then shown performing the type of cheerleading dance, using batons and pole vaults."
+    ],
+    "choice_contexts": [
+      {
+        "context": "A group of cheerleaders run onto a stage before a cheering audience. they",
+        "choice": "get into formation, then begin dancing and flipping as male cheerleaders join them.",
+        "full_context": "A group of cheerleaders run onto a stage before a cheering audience. they get into formation, then begin dancing and flipping as male cheerleaders join them.",
+        "choice_id": 0,
+        "is_correct": true
+      },
+      {
+        "context": "A group of cheerleaders run onto a stage before a cheering audience. they",
+        "choice": "perform a cheer routine before the girls, along with makeup artists, spread out and pose.",
+        "full_context": "A group of cheerleaders run onto a stage before a cheering audience. they perform a cheer routine before the girls, along with makeup artists, spread out and pose.",
+        "choice_id": 1,
+        "is_correct": false
+      },
+      {
+        "context": "A group of cheerleaders run onto a stage before a cheering audience. they",
+        "choice": "take turns jumping on each other like they are performing karate.",
+        "full_context": "A group of cheerleaders run onto a stage before a cheering audience. they take turns jumping on each other like they are performing karate.",
+        "choice_id": 2,
+        "is_correct": false
+      },
+      {
+        "context": "A group of cheerleaders run onto a stage before a cheering audience. they",
+        "choice": "are then shown performing the type of cheerleading dance, using batons and pole vaults.",
+        "full_context": "A group of cheerleaders run onto a stage before a cheering audience. they are then shown performing the type of cheerleading dance, using batons and pole vaults.",
+        "choice_id": 3,
+        "is_correct": false
+      }
+    ],
+    "label": 0,
+    "source": ""
+  },
+  {
+    "id": 246,
+    "activity_label": "Cheerleading",
+    "context": "A group of cheerleaders run onto a stage before a cheering audience. They get into formation, then begin dancing and flipping as male cheerleaders join them. they all",
+    "choices": [
+      "dance and flip on stage while hanging their hats on the sides.",
+      "continue dancing and flipping, doing hand springs.",
+      "dance together with flip up their sleeves.",
+      "perform their routines as the studio rashes to a halt with cheerleaders in the audience."
+    ],
+    "choice_contexts": [
+      {
+        "context": "A group of cheerleaders run onto a stage before a cheering audience. They get into formation, then begin dancing and flipping as male cheerleaders join them. they all",
+        "choice": "dance and flip on stage while hanging their hats on the sides.",
+        "full_context": "A group of cheerleaders run onto a stage before a cheering audience. They get into formation, then begin dancing and flipping as male cheerleaders join them. they all dance and flip on stage while hanging their hats on the sides.",
+        "choice_id": 0,
+        "is_correct": false
+      },
+      {
+        "context": "A group of cheerleaders run onto a stage before a cheering audience. They get into formation, then begin dancing and flipping as male cheerleaders join them. they all",
+        "choice": "continue dancing and flipping, doing hand springs.",
+        "full_context": "A group of cheerleaders run onto a stage before a cheering audience. They get into formation, then begin dancing and flipping as male cheerleaders join them. they all continue dancing and flipping, doing hand springs.",
+        "choice_id": 1,
+        "is_correct": true
+      },
+      {
+        "context": "A group of cheerleaders run onto a stage before a cheering audience. They get into formation, then begin dancing and flipping as male cheerleaders join them. they all",
+        "choice": "dance together with flip up their sleeves.",
+        "full_context": "A group of cheerleaders run onto a stage before a cheering audience. They get into formation, then begin dancing and flipping as male cheerleaders join them. they all dance together with flip up their sleeves.",
+        "choice_id": 2,
+        "is_correct": false
+      },
+      {
+        "context": "A group of cheerleaders run onto a stage before a cheering audience. They get into formation, then begin dancing and flipping as male cheerleaders join them. they all",
+        "choice": "perform their routines as the studio rashes to a halt with cheerleaders in the audience.",
+        "full_context": "A group of cheerleaders run onto a stage before a cheering audience. They get into formation, then begin dancing and flipping as male cheerleaders join them. they all perform their routines as the studio rashes to a halt with cheerleaders in the audience.",
+        "choice_id": 3,
+        "is_correct": false
+      }
+    ],
+    "label": 1,
+    "source": ""
+  },
+  {
+    "id": 247,
+    "activity_label": "Cheerleading",
+    "context": "They get into formation, then begin dancing and flipping as male cheerleaders join them. They all continue dancing and flipping, doing hand springs. when they",
+    "choices": [
+      "are done, they shake hands and walk away, but cheers are heard all around as they're finished.",
+      "are finished, they jump up and down happily and walk off the stage, exhausted.",
+      "are done, a male cheerleader is crowned and an instant replay is shown.",
+      "come down from their workout, they all stop to bow and applaud, then they continue dancing."
+    ],
+    "choice_contexts": [
+      {
+        "context": "They get into formation, then begin dancing and flipping as male cheerleaders join them. They all continue dancing and flipping, doing hand springs. when they",
+        "choice": "are done, they shake hands and walk away, but cheers are heard all around as they're finished.",
+        "full_context": "They get into formation, then begin dancing and flipping as male cheerleaders join them. They all continue dancing and flipping, doing hand springs. when they are done, they shake hands and walk away, but cheers are heard all around as they're finished.",
+        "choice_id": 0,
+        "is_correct": false
+      },
+      {
+        "context": "They get into formation, then begin dancing and flipping as male cheerleaders join them. They all continue dancing and flipping, doing hand springs. when they",
+        "choice": "are finished, they jump up and down happily and walk off the stage, exhausted.",
+        "full_context": "They get into formation, then begin dancing and flipping as male cheerleaders join them. They all continue dancing and flipping, doing hand springs. when they are finished, they jump up and down happily and walk off the stage, exhausted.",
+        "choice_id": 1,
+        "is_correct": true
+      },
+      {
+        "context": "They get into formation, then begin dancing and flipping as male cheerleaders join them. They all continue dancing and flipping, doing hand springs. when they",
+        "choice": "are done, a male cheerleader is crowned and an instant replay is shown.",
+        "full_context": "They get into formation, then begin dancing and flipping as male cheerleaders join them. They all continue dancing and flipping, doing hand springs. when they are done, a male cheerleader is crowned and an instant replay is shown.",
+        "choice_id": 2,
+        "is_correct": false
+      },
+      {
+        "context": "They get into formation, then begin dancing and flipping as male cheerleaders join them. They all continue dancing and flipping, doing hand springs. when they",
+        "choice": "come down from their workout, they all stop to bow and applaud, then they continue dancing.",
+        "full_context": "They get into formation, then begin dancing and flipping as male cheerleaders join them. They all continue dancing and flipping, doing hand springs. when they come down from their workout, they all stop to bow and applaud, then they continue dancing.",
+        "choice_id": 3,
+        "is_correct": false
+      }
+    ],
+    "label": 1,
+    "source": ""
+  }
+]

@@ -1,0 +1,47 @@
+[build-system]
+requires = ["hatchling>=1.25.0"]
+build-backend = "hatchling.build"
+
+[project]
+name = "llm-eval"
+version = "0.1.0"
+description = "LLM_EVAL project initialized with uv (src layout)."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Your Name" }]
+keywords = ["llm", "evaluation", "uv"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3 :: Only",
+  "License :: OSI Approved :: MIT License",
+  "Operating System :: OS Independent",
+]
+dependencies = [
+  "fastapi>=0.111.0",
+  "uvicorn[standard]>=0.30.0",
+  "vllm>=0.5.4",
+  "pydantic>=2.7.0",
+  "requests>=2.32.0",
+  "aiohttp>=3.9.0",
+  "lm-eval>=0.4.0",
+  "numpy>=1.24.0",
+  "pandas>=2.0.0",
+  "tqdm>=4.65.0",
+]
+
+[project.optional-dependencies]
+cpu = [
+  "transformers>=4.43.0",
+  "torch>=2.3.0",
+]
+
+[project.urls]
+Homepage = "https://example.com"
+Repository = "https://example.com/repo"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/llm_eval"]
+
+[tool.uv]
+# uv respects PEP 621 metadata; this section can host uv-specific settings if needed.

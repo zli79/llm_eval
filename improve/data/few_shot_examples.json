@@ -1,0 +1,131 @@
+[
+  {
+    "id": 4,
+    "activity_label": "Removing ice from car",
+    "context": "Then, the man writes over the snow covering the window of a car, and a woman wearing winter clothes smiles. then",
+    "choices": [
+      ", the man adds wax to the windshield and cuts it.",
+      ", a person board a ski lift, while two men supporting the head of the person wearing winter clothes snow as the we girls sled.",
+      ", the man puts on a christmas coat, knitted with netting.",
+      ", the man continues removing the snow on his car."
+    ],
+    "choice_contexts": [
+      {
+        "context": "Then, the man writes over the snow covering the window of a car, and a woman wearing winter clothes smiles. then",
+        "choice": ", the man adds wax to the windshield and cuts it.",
+        "full_context": "Then, the man writes over the snow covering the window of a car, and a woman wearing winter clothes smiles. then , the man adds wax to the windshield and cuts it.",
+        "choice_id": 0,
+        "is_correct": false
+      },
+      {
+        "context": "Then, the man writes over the snow covering the window of a car, and a woman wearing winter clothes smiles. then",
+        "choice": ", a person board a ski lift, while two men supporting the head of the person wearing winter clothes snow as the we girls sled.",
+        "full_context": "Then, the man writes over the snow covering the window of a car, and a woman wearing winter clothes smiles. then , a person board a ski lift, while two men supporting the head of the person wearing winter clothes snow as the we girls sled.",
+        "choice_id": 1,
+        "is_correct": false
+      },
+      {
+        "context": "Then, the man writes over the snow covering the window of a car, and a woman wearing winter clothes smiles. then",
+        "choice": ", the man puts on a christmas coat, knitted with netting.",
+        "full_context": "Then, the man writes over the snow covering the window of a car, and a woman wearing winter clothes smiles. then , the man puts on a christmas coat, knitted with netting.",
+        "choice_id": 2,
+        "is_correct": false
+      },
+      {
+        "context": "Then, the man writes over the snow covering the window of a car, and a woman wearing winter clothes smiles. then",
+        "choice": ", the man continues removing the snow on his car.",
+        "full_context": "Then, the man writes over the snow covering the window of a car, and a woman wearing winter clothes smiles. then , the man continues removing the snow on his car.",
+        "choice_id": 3,
+        "is_correct": true
+      }
+    ],
+    "label": 3,
+    "source": ""
+  },
+  {
+    "id": 8,
+    "activity_label": "Baking cookies",
+    "context": "A female chef in white uniform shows a stack of baking pans in a large kitchen presenting them. the pans",
+    "choices": [
+      "contain egg yolks and baking soda.",
+      "are then sprinkled with brown sugar.",
+      "are placed in a strainer on the counter.",
+      "are filled with pastries and loaded into the oven."
+    ],
+    "choice_contexts": [
+      {
+        "context": "A female chef in white uniform shows a stack of baking pans in a large kitchen presenting them. the pans",
+        "choice": "contain egg yolks and baking soda.",
+        "full_context": "A female chef in white uniform shows a stack of baking pans in a large kitchen presenting them. the pans contain egg yolks and baking soda.",
+        "choice_id": 0,
+        "is_correct": false
+      },
+      {
+        "context": "A female chef in white uniform shows a stack of baking pans in a large kitchen presenting them. the pans",
+        "choice": "are then sprinkled with brown sugar.",
+        "full_context": "A female chef in white uniform shows a stack of baking pans in a large kitchen presenting them. the pans are then sprinkled with brown sugar.",
+        "choice_id": 1,
+        "is_correct": false
+      },
+      {
+        "context": "A female chef in white uniform shows a stack of baking pans in a large kitchen presenting them. the pans",
+        "choice": "are placed in a strainer on the counter.",
+        "full_context": "A female chef in white uniform shows a stack of baking pans in a large kitchen presenting them. the pans are placed in a strainer on the counter.",
+        "choice_id": 2,
+        "is_correct": false
+      },
+      {
+        "context": "A female chef in white uniform shows a stack of baking pans in a large kitchen presenting them. the pans",
+        "choice": "are filled with pastries and loaded into the oven.",
+        "full_context": "A female chef in white uniform shows a stack of baking pans in a large kitchen presenting them. the pans are filled with pastries and loaded into the oven.",
+        "choice_id": 3,
+        "is_correct": true
+      }
+    ],
+    "label": 3,
+    "source": ""
+  },
+  {
+    "id": 31,
+    "activity_label": "Getting a haircut",
+    "context": "He scrubs in the shampoo and then washes it off. He then combs it and blow dries his hair after styling it with gel. he",
+    "choices": [
+      "then rinses it off in the sink.",
+      "lets his hair down, giving it a final blow dry before putting it next to his face.",
+      "uses an electric clipper to groom the sideburns and the temples.",
+      "then sprays some liquid on his hair."
+    ],
+    "choice_contexts": [
+      {
+        "context": "He scrubs in the shampoo and then washes it off. He then combs it and blow dries his hair after styling it with gel. he",
+        "choice": "then rinses it off in the sink.",
+        "full_context": "He scrubs in the shampoo and then washes it off. He then combs it and blow dries his hair after styling it with gel. he then rinses it off in the sink.",
+        "choice_id": 0,
+        "is_correct": false
+      },
+      {
+        "context": "He scrubs in the shampoo and then washes it off. He then combs it and blow dries his hair after styling it with gel. he",
+        "choice": "lets his hair down, giving it a final blow dry before putting it next to his face.",
+        "full_context": "He scrubs in the shampoo and then washes it off. He then combs it and blow dries his hair after styling it with gel. he lets his hair down, giving it a final blow dry before putting it next to his face.",
+        "choice_id": 1,
+        "is_correct": false
+      },
+      {
+        "context": "He scrubs in the shampoo and then washes it off. He then combs it and blow dries his hair after styling it with gel. he",
+        "choice": "uses an electric clipper to groom the sideburns and the temples.",
+        "full_context": "He scrubs in the shampoo and then washes it off. He then combs it and blow dries his hair after styling it with gel. he uses an electric clipper to groom the sideburns and the temples.",
+        "choice_id": 2,
+        "is_correct": true
+      },
+      {
+        "context": "He scrubs in the shampoo and then washes it off. He then combs it and blow dries his hair after styling it with gel. he",
+        "choice": "then sprays some liquid on his hair.",
+        "full_context": "He scrubs in the shampoo and then washes it off. He then combs it and blow dries his hair after styling it with gel. he then sprays some liquid on his hair.",
+        "choice_id": 3,
+        "is_correct": false
+      }
+    ],
+    "label": 2,
+    "source": ""
+  }
+]

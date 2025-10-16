@@ -1,0 +1,62 @@
+[
+  {
+    "question": "If a train travels 120 miles in 2 hours, what is its average speed?",
+    "choices": ["60 mph", "40 mph", "80 mph", "100 mph"],
+    "answer": "60 mph",
+    "reasoning": "Speed = Distance / Time = 120 miles / 2 hours = 60 mph"
+  },
+  {
+    "question": "What is 15% of 200?",
+    "choices": ["25", "30", "35", "40"],
+    "answer": "30",
+    "reasoning": "15% of 200 = 0.15 × 200 = 30"
+  },
+  {
+    "question": "If all birds can fly and penguins are birds, can penguins fly?",
+    "choices": ["Yes", "No", "Maybe", "Not enough information"],
+    "answer": "No",
+    "reasoning": "This is a logical fallacy. While the premise states all birds can fly, in reality penguins cannot fly, making the premise false."
+  },
+  {
+    "question": "If A > B and B > C, then A > C. This is an example of:",
+    "choices": ["Transitive property", "Commutative property", "Associative property", "Distributive property"],
+    "answer": "Transitive property",
+    "reasoning": "The transitive property states that if A > B and B > C, then A > C."
+  },
+  {
+    "question": "What is the chemical symbol for gold?",
+    "choices": ["Go", "Gd", "Au", "Ag"],
+    "answer": "Au",
+    "reasoning": "Gold's chemical symbol is Au, derived from the Latin word 'aurum'."
+  },
+  {
+    "question": "Which planet is known as the Red Planet?",
+    "choices": ["Venus", "Mars", "Jupiter", "Saturn"],
+    "answer": "Mars",
+    "reasoning": "Mars is called the Red Planet due to iron oxide (rust) on its surface."
+  },
+  {
+    "question": "The quick brown fox jumps over the lazy dog. What does this sentence demonstrate?",
+    "choices": ["Alliteration", "A pangram", "A palindrome", "A metaphor"],
+    "answer": "A pangram",
+    "reasoning": "This sentence contains every letter of the alphabet at least once, making it a pangram."
+  },
+  {
+    "question": "What should you do if you see smoke coming from your kitchen?",
+    "choices": ["Ignore it", "Call 911 immediately", "Wait and see", "Open all windows"],
+    "answer": "Call 911 immediately",
+    "reasoning": "Smoke in the kitchen could indicate a fire, which requires immediate emergency response."
+  },
+  {
+    "question": "What will this code output: print(2 + 3 * 4)?",
+    "choices": ["20", "14", "24", "Error"],
+    "answer": "14",
+    "reasoning": "Due to operator precedence, multiplication (3 * 4 = 12) is performed before addition (2 + 12 = 14)."
+  },
+  {
+    "question": "Which country is known as the Land of the Rising Sun?",
+    "choices": ["China", "Japan", "South Korea", "Thailand"],
+    "answer": "Japan",
+    "reasoning": "Japan is called the Land of the Rising Sun because it is located to the east of Asia, where the sun rises."
+  }
+]

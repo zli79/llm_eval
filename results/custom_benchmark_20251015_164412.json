@@ -1,0 +1,54 @@
+{
+  "accuracy": 0.3333333333333333,
+  "total_examples": 3,
+  "correct_examples": 1,
+  "total_time": 27.559656620025635,
+  "avg_time_per_example": 9.186552206675211,
+  "detailed_results": [
+    {
+      "question": "If a train travels 120 miles in 2 hours, what is its average speed?",
+      "choices": [
+        "60 mph",
+        "40 mph",
+        "80 mph",
+        "100 mph"
+      ],
+      "answer": "60 mph",
+      "predicted": "To find the average speed, we use the formula:\n\nAverage Speed = Total",
+      "correct": false,
+      "response": "To find the average speed, we use the formula:\n\nAverage Speed = Total",
+      "duration": 15.916818141937256,
+      "reasoning": "Speed = Distance / Time = 120 miles / 2 hours = 60 mph"
+    },
+    {
+      "question": "What is 15% of 200?",
+      "choices": [
+        "25",
+        "30",
+        "35",
+        "40"
+      ],
+      "answer": "30",
+      "predicted": "To find 15% of 200, you can use the following calculation:",
+      "correct": false,
+      "response": "To find 15% of 200, you can use the following calculation:",
+      "duration": 5.7621777057647705,
+      "reasoning": "15% of 200 = 0.15 \u00d7 200 = 30"
+    },
+    {
+      "question": "If all birds can fly and penguins are birds, can penguins fly?",
+      "choices": [
+        "Yes",
+        "No",
+        "Maybe",
+        "Not enough information"
+      ],
+      "answer": "No",
+      "predicted": "No",
+      "correct": true,
+      "response": "B. No\n\nExplanation: The premise states that all birds can fly. However",
+      "duration": 5.880660772323608,
+      "reasoning": "This is a logical fallacy. While the premise states all birds can fly, in reality penguins cannot fly, making the premise false."
+    }
+  ]
+}
